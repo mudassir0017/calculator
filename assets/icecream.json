@@ -1,0 +1,40 @@
+{
+  "icecreams": [
+    {
+      "flavor": "Vanilla",
+      "description": "Classic and creamy vanilla ice cream.",
+      "toppings": ["Chocolate Sauce", "Sprinkles"],
+      "price": 4.99,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Matkakulfi.jpg/250px-Matkakulfi.jpg",
+      "ingredients": [
+        { "name": "Vanilla Extract" },
+        { "name": "Heavy Cream" },
+        { "name": "Sugar", "quantity": "1 cup" }
+      ]
+    },
+    {
+      "flavor": "Chocolate",
+      "description": "Rich and indulgent chocolate ice cream.",
+      "toppings": ["Caramel Drizzle", "Choco Chips"],
+      "price": 5.49,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNO15R5lwjylCd9K1yFIWHRicOq-VLQi3JSlWUtVVaM9NsFehq-4RmJDI&s",
+      "ingredients": [
+        { "name": "Cocoa Powder" },
+        { "name": "Whipping Cream" },
+        { "name": "Egg Yolks" }
+      ]
+    },
+    {
+      "flavor": "Strawberry",
+      "description": "Fresh strawberry flavor with a fruity twist.",
+      "toppings": ["Strawberry Syrup", "Whipped Cream"],
+      "price": 4.79,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSeiPoZ4SS7CYjjNaKlvdsl-bjiSJ2sxewjgxFYtoQJD-K1oHijJCPijHtAYPcMenYYuxnSQ&s",
+      "ingredients": [
+        { "name": "Fresh Strawberries" },
+        { "name": "Sugar" },
+        { "name": "Milk" }
+      ]
+    }
+  ]
+}
